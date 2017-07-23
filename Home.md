@@ -17,6 +17,7 @@ The whole application is formed of three parts:
 ### Server owner/admin
 Adding randi to your server is no different from adding any other bot to a
 server. Although you're free to give randi any permissions you want, we recommend these ones:
+
 Required | Recommended
 ---------|------------
 Read Messages | Manage Messages
