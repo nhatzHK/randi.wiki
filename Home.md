@@ -46,7 +46,7 @@ appear in each comic.
 
 ### Bot Devs
 randi is Open Source. You can clone it, fork it, copy it and of course se it
-freely and in any ways you want that doesn't infringe the license.
+freely and in any way you want that doesn't infringe the license.
 
 You can contribute to randi by taking one of the current issues and solving it
 or creating an issue yourself. You can also join the [development server](https://discord.gg/rwjq3Mh). You can help. It does not matter if you know programming or not. You can help. Visit the issue list, the project list and the milestine list to find out where the bot's development is headed.
